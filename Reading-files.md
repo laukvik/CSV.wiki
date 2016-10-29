@@ -1,4 +1,3 @@
-## Reading files
 
 The easiest way to read a CSV file is to call the default constructor. This method will try to auto detect separator character and encoding.
 
